@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "AUAdNWHvetp0nR7/dMmoBiNZI5t+xTfkfOaS6vWmOKc=",
+  "Source": "webAPI_demo",
+  "BasePath": "_content/webAPI_demo",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

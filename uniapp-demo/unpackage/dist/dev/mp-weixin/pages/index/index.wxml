@@ -1,0 +1,1 @@
+<view class="content"><button type="primary" bindtap="{{a}}">获取数据库用户列表</button><view wx:for="{{b}}" wx:for-item="item" wx:key="d" style="margin:15rpx"> 姓名：{{item.a}}，年龄：{{item.b}}，手机：{{item.c}}</view></view>

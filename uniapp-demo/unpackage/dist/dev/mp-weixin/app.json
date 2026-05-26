@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "renderer": "webview",
+  "networkTimeout": {
+    "request": 30000
+  },
+  "disableUniAppSocket": true,
+  "usingComponents": {}
+}
